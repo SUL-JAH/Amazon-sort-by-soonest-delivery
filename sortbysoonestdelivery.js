@@ -1,7 +1,8 @@
 // ==UserScript==
 // @name         Amazon UK - Sort by Soonest Delivery
 // @namespace    https://amazon.co.uk
-// @version      2.0
+// @author       Sulayman Jahangir
+// @version      1.0
 // @description  Adds floating controls on Amazon UK search pages to sort items by earliest delivery date
 // @match        https://amazon.co.uk*
 // @match        https://amazon.co.uk*
