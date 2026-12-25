@@ -4,8 +4,7 @@
 // @author       Sulayman Jahangir
 // @version      1.0
 // @description  Adds floating controls on Amazon UK search pages to sort items by earliest delivery date
-// @match        https://amazon.co.uk*
-// @match        https://amazon.co.uk*
+// @match        https://amazon.co.uk
 // @run-at       document-idle
 // @grant        none
 // ==/UserScript==
